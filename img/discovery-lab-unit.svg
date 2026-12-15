@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" width="1240" height="860" role="img" aria-labelledby="ttl desc">
+<title id="ttl">PureCRAFT Discovery Lab bar-top unit — general arrangement</title>
+<desc id="desc">Front elevation of the PureCRAFT Discovery Lab bar-top treatment unit, 17 inches wide by 18.5 deep by 31.5 high. A wide touchscreen and control knob sit across the upper face. Below is an illuminated front bottle bay holding a 750 millilitre bottle on a dock, with a clamping head above it. Ghosted behind the shell are the 12.5 litre stainless treatment vessel, the ultrasonic module, the vacuum pump module and the removable nitrogen and carbon dioxide gas cassette behind a vented service door. A drawing, not a photograph.</desc>
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#171c1e"/><stop offset=".2" stop-color="#2e3537"/><stop offset=".7" stop-color="#242a2c"/><stop offset="1" stop-color="#121617"/></linearGradient>
+<linearGradient id="bay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a16"/><stop offset=".45" stop-color="#120e09"/><stop offset="1" stop-color="#2e2113"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e7678"/><stop offset=".3" stop-color="#d6dcdc"/><stop offset=".6" stop-color="#a6afb0"/><stop offset="1" stop-color="#5f6769"/></linearGradient>
+<linearGradient id="spirit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a3f12"/><stop offset=".35" stop-color="#d98b33"/><stop offset="1" stop-color="#8a4a16"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffcf87" stop-opacity=".75"/><stop offset="1" stop-color="#ffcf87" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1240" height="860" fill="#f4f0e7"/>
+<rect x="452" y="120" width="280" height="530" rx="16" fill="url(#body)"/>
+<rect x="476" y="150" width="166" height="74" rx="6" fill="#0a0f11" stroke="#404a4c" stroke-width="2"/>
+<rect x="484" y="158" width="150" height="10" rx="2" fill="#1d4f55"/>
+<text x="500" y="196" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#6ddc8a">5.03</text>
+<text x="576" y="196" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#e8c24a">4.98</text>
+<rect x="484" y="206" width="150" height="5" rx="2" fill="#2a3436"/>
+<circle cx="684" cy="187" r="20" fill="#333c3e" stroke="#505a5c" stroke-width="2"/>
+<circle cx="684" cy="187" r="7" fill="#1b2122"/>
+<rect x="478" y="246" width="130" height="282" rx="14" fill="#0c1011"/>
+<rect x="486" y="254" width="114" height="266" rx="10" fill="url(#bay)"/>
+<ellipse cx="543.0" cy="496" rx="96" ry="46" fill="url(#glow)"/>
+<ellipse cx="543.0" cy="270" rx="90" ry="26" fill="url(#glow)" opacity=".6"/>
+<rect x="525" y="258" width="36" height="34" rx="4" fill="url(#steel)"/>
+<rect x="536" y="292" width="14" height="22" fill="#9aa3a4"/>
+<rect x="529" y="312" width="28" height="12" rx="4" fill="#c2c9ca"/>
+<path d="M533 330 L553 330 L553 352 Q569 364 569 390 L569 470 Q569 480 559 480 L527 480 Q517 480 517 470 L517 390 Q517 364 533 352 Z" fill="url(#spirit)" opacity=".95"/>
+<path d="M533 330 L553 330 L553 352 Q569 364 569 390 L569 470 Q569 480 559 480 L527 480 Q517 480 517 470 L517 390 Q517 364 533 352 Z" fill="none" stroke="#f0c48a" stroke-width="1.6" opacity=".7"/>
+<rect x="529" y="396" width="28" height="34" rx="3" fill="#f3e6cf" opacity=".92"/>
+<rect x="531" y="322" width="24" height="10" rx="2" fill="#2b3234"/>
+<ellipse cx="543" cy="486" rx="56" ry="14" fill="#b9c0c1"/>
+<ellipse cx="543" cy="484" rx="44" ry="10" fill="#8d9698"/>
+<rect x="486" y="254" width="114" height="266" rx="10" fill="none" stroke="#4e5759" stroke-width="2"/>
+<rect x="712" y="286" width="9" height="150" rx="4.5" fill="#aeb6b7"/>
+<rect x="690" y="500" width="34" height="5" rx="2.5" fill="#39413f"/>
+<rect x="690" y="512" width="34" height="5" rx="2.5" fill="#39413f"/>
+<rect x="690" y="524" width="34" height="5" rx="2.5" fill="#39413f"/>
+<rect x="690" y="536" width="34" height="5" rx="2.5" fill="#39413f"/>
+<rect x="690" y="548" width="34" height="5" rx="2.5" fill="#39413f"/>
+<rect x="690" y="560" width="34" height="5" rx="2.5" fill="#39413f"/>
+<g opacity=".95">
+<rect x="488" y="150" width="184" height="76" rx="8" fill="none" stroke="#b9663d" stroke-width="0" />
+<rect x="620" y="300" width="66" height="104" rx="8" fill="none" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="6 5"/>
+<ellipse cx="653" cy="300" rx="33" ry="8" fill="none" stroke="#c98a55" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M653 392 L653 404" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="4 3"/>
+<ellipse cx="653" cy="406" rx="12" ry="4" fill="none" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="4 3"/>
+<rect x="626" y="418" width="54" height="34" rx="5" fill="none" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="488" y="556" width="68" height="52" rx="6" fill="none" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="522" cy="582" r="13" fill="none" stroke="#c98a55" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="580" y="546" width="90" height="74" rx="6" fill="none" stroke="#c98a55" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="592" y="558" width="26" height="52" rx="11" fill="none" stroke="#7fae7a" stroke-width="2"/>
+<rect x="630" y="558" width="26" height="52" rx="11" fill="none" stroke="#9aa3a4" stroke-width="2"/>
+<text x="605" y="590" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#7fae7a">N₂</text>
+<text x="643" y="590" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#9aa3a4">CO₂</text>
+</g>
+<rect x="474" y="650" width="16" height="16" rx="4" fill="#1b2122"/>
+<rect x="692" y="650" width="16" height="16" rx="4" fill="#1b2122"/>
+<rect x="452" y="120" width="280" height="530" rx="16" fill="none" stroke="#0e1213" stroke-width="2"/>
+<line x1="416" y1="120" x2="416" y2="666" stroke="#a79f93" stroke-width="1.2"/>
+<line x1="409" y1="120" x2="423" y2="120" stroke="#a79f93" stroke-width="1.2"/>
+<line x1="409" y1="666" x2="423" y2="666" stroke="#a79f93" stroke-width="1.2"/>
+<text x="436" y="393" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#a79f93" transform="rotate(-90 436 393)">31.5" H</text>
+<line x1="452" y1="694" x2="732" y2="694" stroke="#a79f93" stroke-width="1.2"/>
+<line x1="452" y1="687" x2="452" y2="701" stroke="#a79f93" stroke-width="1.2"/>
+<line x1="732" y1="687" x2="732" y2="701" stroke="#a79f93" stroke-width="1.2"/>
+<text x="592.0" y="716" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#a79f93">17.0" W  ·  18.5" D</text>
+<path d="M 646 187 L 756 187 L 756 172 L 780 172" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="177" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Touchscreen HMI</text>
+<text x="792" y="196" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Interface, system status and recipe control</text>
+<path d="M 690 300 L 756 300 L 756 238 L 780 238" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="243" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Treatment vessel — 12.5 L stainless (316)</text>
+<path d="M 669 406 L 756 406 L 756 290 L 780 290" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="295" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Sparger / gas injection</text>
+<text x="792" y="314" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Frit and diffusion stone</text>
+<path d="M 684 435 L 756 435 L 756 356 L 780 356" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="361" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Ultrasonic module — 24 kHz</text>
+<text x="792" y="380" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Transducer and horn</text>
+<path d="M 725 330 L 756 330 L 756 428 L 780 428" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="433" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Vented service door</text>
+<text x="792" y="452" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Safety-interlocked access panel</text>
+<path d="M 674 583 L 756 583 L 756 510 L 780 510" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="792" y="515" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Removable gas cassette</text>
+<text x="792" y="534" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">22 ft³ N₂ + 2.5 lb CO₂, dual-stage regulators,</text>
+<text x="792" y="552" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">mass flow controllers and CO₂ load cell.</text>
+<text x="792" y="570" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Slides out for service and swap.</text>
+<path d="M 480 290 L 452 290 L 452 268 L 414 268" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="404" y="262" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Front bottle bay</text>
+<text x="404" y="281" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Illuminated, access optimised</text>
+<path d="M 513 352 L 470 352 L 470 372 L 414 372" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="404" y="366" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">750 mL bottle per cycle</text>
+<text x="404" y="385" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Clamped and detected on dock</text>
+<path d="M 484 582 L 452 582 L 452 600 L 414 600" fill="none" stroke="#b9663d" stroke-width="1.2"/>
+<text x="404" y="594" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#202824">Vacuum pump module</text>
+<text x="404" y="613" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#3f4a44">Dry pump with silencer</text>
+<line x1="120" y1="762" x2="1120" y2="762" stroke="#202824" stroke-width="1.6"/>
+<text x="120" y="796" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#202824">PureCRAFT™ Discovery Lab</text>
+<text x="120" y="818" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#3f4a44">Bar-top unit · general arrangement</text>
+<text x="120" y="842" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#b9663d">INDICATIVE DRAWING — NOT A PHOTOGRAPH. Dimensions are target; enclosure detail subject to final engineering.</text>
+<text x="1120" y="796" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#8a948c">PERSEDO LLC · US 9,200,243 B2</text>
+<text x="1120" y="818" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" fill="#3f4a44">Treatment cycle: vacuum · N₂ · CO₂ · equalise · release</text>
+<text x="1120" y="842" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#3f4a44">Ventilation and gas supply required at site</text>
+</svg>

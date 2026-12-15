@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you &mdash; Persedo | PureCRAFT</title>
+<meta name="description" content="Your inquiry has reached Persedo | PureCRAFT.">
+<link rel="stylesheet" href="css/pc.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Persedo<sup class="trademark">&trade;</sup><span>PureCRAFT<sup class="trademark">&trade;</sup></span></a>
+<button class="menu" aria-label="Open navigation" aria-expanded="false">&#9776;</button>
+<nav>
+<a href="index.html#technology">Technology</a>
+<a href="index.html#solutions">Solutions</a>
+<a href="index.html#discovery">Discovery Lab</a>
+<a href="index.html#partners">Our partners</a>
+<a class="navcta" href="index.html#contact">Let&rsquo;s talk &#8599;</a>
+</nav>
+</header>
+<main>
+<section class="hero page" style="background:linear-gradient(90deg,rgba(15,25,22,.94),rgba(15,25,22,.55)),url('img/unit-wide.jpg') center/cover">
+<div class="herocopy">
+<p class="eyebrow">Inquiry received</p>
+<h1>Thank you.</h1>
+<p>Your message has reached us. Someone will come back to you directly &mdash; technical questions reach the people who built the process, not a form queue.</p>
+<div class="buttons">
+<a class="button" href="index.html">Back to the site <span aria-hidden="true">&#8599;</span></a>
+<a class="button outline" href="technology.html">How C.R.A.F.T. works <span aria-hidden="true">&#8599;</span></a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="brand">Persedo<sup class="trademark">&trade;</sup><span>PureCRAFT<sup class="trademark">&trade;</sup></span></div>
+<small>&copy; <span id="year">2026</span> Persedo. All rights reserved.<br>Spirits innovation. Please enjoy responsibly.</small>
+<a class="textlink" href="index.html#contact">Connect with us &#8599;</a>
+</footer>
+<script>
+document.querySelector('.menu').addEventListener('click',function(){
+  var n=document.querySelector('header nav');n.classList.toggle('open');
+  this.setAttribute('aria-expanded',n.classList.contains('open'));
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
