@@ -179,3 +179,10 @@ header nav > .navcta{border-radius:999px}
 .plogo-wrap{display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin-bottom:20px;min-height:68px;min-width:118px}
 .plogo{height:42px;width:auto;max-width:150px;object-fit:contain;display:block}
 @media(max-width:800px){.plogo{height:38px}.plogo-wrap{min-height:62px;padding:10px 16px}}
+.founder{display:grid;grid-template-columns:286px 1fr;gap:40px;align-items:start;margin-top:30px}
+.founder figure{margin:0}
+.founder img{width:100%;height:auto;border-radius:18px;display:block;border:1px solid var(--line)}
+.founder figcaption{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#7b837a;margin-top:12px}
+.dark .founder img{border-color:#46514a}
+.dark .founder figcaption{color:#9aa69c}
+@media(max-width:800px){.founder{grid-template-columns:1fr;gap:22px}.founder figure{max-width:240px}}
